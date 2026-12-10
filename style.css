@@ -533,7 +533,18 @@ a {
     transform: scale(1.04);
 }
 
+/* Khusus GIF NDVI */
+.story-image img[src*="NDVI dan NDRE.gif"] {
+    object-fit: contain;
+}
 
+.story-image:hover img[src*="NDVI dan NDRE.gif"] {
+    transform: none;
+}
+
+.story-image:hover img:not([src*="NDVI dan NDRE.gif"]) {
+    transform: scale(1.04);
+}
 .story-content h3 {
     font-family: 'Playfair Display', serif;
     color: var(--navy);
