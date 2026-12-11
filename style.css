@@ -559,8 +559,11 @@ a {
     font-size: 14px;
     line-height: 2;
     text-align: justify;
+    margin-bottom: 22px;
 }
-
+.story-content > p:last-of-type {
+    margin-bottom: 0;
+}
 .story-anchor {
     scroll-margin-top: 90px;
 }
