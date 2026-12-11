@@ -558,6 +558,7 @@ a {
     color: var(--muted);
     font-size: 14px;
     line-height: 2;
+    text-align: justify;
 }
 
 .story-anchor {
